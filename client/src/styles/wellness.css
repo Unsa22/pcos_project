@@ -1,0 +1,475 @@
+/* Page background */
+body {
+  background-color: #fce4ec; /* ✅ full page background pink */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Form */
+.wellness-form {
+  background-color: #fff;
+  padding: 40px 50px;
+  border-radius: 18px;
+  box-shadow: 0px 10px 28px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 600px; /* form narrow but tall */
+  margin: 40px auto;  /* thoda space top/bottom se */
+  display: flex;
+  flex-direction: column; /* ek ke neeche ek */
+  gap: 20px;
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Input fields */
+.wellness-form input[type="number"],
+.wellness-form input[type="text"],
+.wellness-form textarea {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.wellness-form input:focus,
+.wellness-form textarea:focus {
+  border-color: #c2185b;
+  background: #fff;
+  box-shadow: 0px 0px 8px rgba(194, 24, 91, 0.25);
+}
+
+.desc-text {
+  color: #c2185b;
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+
+/* Checkbox group vertical */
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.checkbox-group label {
+  font-size: 15px;
+  color: #444;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  transition: all 0.2s;
+}
+
+.checkbox-group label:hover {
+  background: #ffe6ef;
+  color: #c2185b;
+  border-color: #f48fb1;
+}
+
+.wellness-form input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #c2185b;
+}
+/* Add these styles in wellness.css or a new css file */
+
+/* Common modal styling */
+.modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.5); /* dim background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 700px;
+  width: 90%;
+  max-height: 90%;
+  overflow-y: auto;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Diet image popup */
+.diet-description-popup {
+  position: fixed;
+  z-index: 1100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.diet-description-popup .popup-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  text-align: left;
+}
+
+.diet-description-popup .popup-content h3 {
+  margin-top: 0;
+}
+
+.diet-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 5px;
+  transition: transform 0.2s;
+}
+
+.diet-item img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.form-group {
+  background-color: #ffe4ec;
+  border-radius: 15px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.checkbox-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: bold;
+  color: #070707;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Button */
+.form-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.wellness-form button {
+  background: linear-gradient(135deg, #c2185b, #e91e63);
+  color: #fce4ec;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 6px 18px rgba(233, 30, 99, 0.35);
+}
+
+.wellness-form button:hover {
+  background: linear-gradient(135deg, #ad1457, #d81b60);
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 25px rgba(233, 30, 99, 0.4);
+}
+
+/* Recommendation result */
+.recommendation {
+  margin: 45px auto 0;
+  text-align: left;
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.12);
+  max-width: 700px;
+  width: 100%;
+  animation: fadeInUp 0.6s ease;
+  border-left: 6px solid #c2185b; /* accent line */
+}
+
+.recommendation h3 {
+  color: #c2185b;
+  font-size: 1.8rem;
+  margin-bottom: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.recommendation pre {
+  white-space: pre-wrap;   /* ✅ wrap long text */
+  word-wrap: break-word;   /* ✅ break long words */
+  font-size: 15.5px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 12px;
+  background: #fdf2f6;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #f8bbd0;
+}
+
+/* subtle fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.recommendation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.recommendation-btn {
+    background: #555;
+    color: #fff;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.recommendation-btn:hover {
+    background: #c2185b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.recommendation-text h4 {
+  color: #c2185b;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.recommendation-text p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 3px 0;
+}
+
+
+.modal {
+    position: fixed; 
+    z-index: 1001; 
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.7); 
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+    background-color: #fefefe; 
+    padding: 25px 30px; 
+    border: none;
+    width: 90%; 
+    max-width: 900px; 
+    border-radius: 18px; 
+    max-height: 85vh;
+    overflow-y: auto;
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.close {
+    color: #aaa; 
+    float: right; 
+    font-size: 28px; 
+    font-weight: bold;
+}
+
+.close:hover, .close:focus {
+    color: black; 
+    text-decoration: none; 
+    cursor: pointer;
+}
+
+.video-container, .image-container {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px; 
+    margin-top: 20px;
+}
+
+.video-container h4, .image-container p {
+    text-align: center; 
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+    text-transform: capitalize;
+}
+
+.video-container video {
+    border-radius: 10px;
+    background-color: #000;
+    width: 100%;
+}
+
+.image-container img {
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+.loading-text {
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: #c2185b;
+  margin-top: 30px;
+  animation: fadeInBlink 1.5s ease-in-out infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.loading-text::after {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border: 3px solid #c2185b;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+/* Smooth fade & blinking effect */
+@keyframes fadeInBlink {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* Spinner rotation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+/* Diet Description Popup */
+.diet-description-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+
+.diet-description-popup .popup-content {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.diet-description-popup .popup-content h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #c2185b;
+  font-weight: bold;
+}
+
+.diet-description-popup .popup-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 0;
+}
+
+.diet-description-popup .popup-content .close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #c2185b;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+python-multipart
+pydantic
+python-dateutil
+python-dotenv

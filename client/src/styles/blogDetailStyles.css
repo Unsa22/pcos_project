@@ -1,0 +1,161 @@
+.blog-details-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  position: relative;
+}
+
+.blog-details-container h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.blog-details-container .blog-author {
+  font-size: 1.2em;
+  font-style: italic;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.blog-details-container .blog-description {
+  font-size: 1.2em;
+  font-style: italic;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.blog-details-container .blog-date {
+  font-size: 1.1em;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.blog-status {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+  padding: 5px 10px;
+  border-radius: 15px;
+  display: inline-block;
+  left: 50%;
+  position: relative;
+  transform: translateX(-50%);
+  font-size: 0.9em;
+}
+
+.blog-status.public {
+  background-color: #e8f5e9; /* Light green */
+  color: #c2185b;
+}
+
+.blog-status.private {
+  background-color: #ffebee; /* Light red */
+  color: #c2185b;
+}
+
+.blog-details-container .blog-image {
+  width: 50%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-details-container .blog-content {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.blog-details-container .back-btn {
+  background-color: #c2185b;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  border-radius: 6px;
+}
+
+.blog-details-container .back-btn:hover {
+  background-color: #a3154e;
+}
+
+.comment-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.comment-section textarea {
+  width: 80%;
+  height: 100px;
+  padding: 10px;
+  font-size: 1em;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.comment-section .submit-comment-btn {
+  background-color: #c2185b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.2em;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.comment-section .submit-comment-btn:hover {
+  background-color: #b0004d;
+}
+
+.loading-text {
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 4rem;
+  color: #c2185b;
+}
+
+.author-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.edit-btn, .delete-btn, .toggle-status-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.edit-btn {
+  background-color: #c2185b;
+}
+.edit-btn:hover {
+  background-color: #c2185b;
+}
+
+.delete-btn {
+  background-color: #c2185b;
+}
+.delete-btn:hover {
+  background-color: #c2185b;
+}
+
+.toggle-status-btn {
+    background-color: #c2185b;
+}
+.toggle-status-btn:hover {
+    background-color: #c2185b;
+}

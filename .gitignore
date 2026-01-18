@@ -1,0 +1,26 @@
+# Node
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# ML models
+*.h5
+*.pkl
+
+# Build folders
+dist/
+build/
+
+# OS files
+.DS_Store

@@ -1,0 +1,58 @@
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  background-image: url("https://www.womanlog.com/getimage?key=7ea568db27821f7d68b5bf3cd28abda4d1157768a1c2be901ba08aa0e8383001");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+.welcome-box {
+  background-color: rgba(0, 0, 0, 0.5); /* Dark translucent background */
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease-in-out;
+}
+
+.welcome-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #1C1C3C(0, 0, 0, 0.6);
+}
+
+.welcome-box h4 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.welcome-box h4 span {
+  color: #1C1C3C; /* Golden Yellow for username */
+  font-weight: 700;
+}
+
+.welcome-box p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #eee;
+  margin-top: 5px;
+}
+
+@media (max-width: 700px) {
+  .welcome-box {
+    padding: 30px 20px;
+  }
+
+  .welcome-box h4 {
+    font-size: 26px;
+  }
+
+  .welcome-box p {
+    font-size: 16px;
+  }
+}

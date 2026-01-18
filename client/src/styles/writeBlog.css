@@ -1,0 +1,110 @@
+.write-blog-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #fce4ec;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.write-blog-heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #c2185b;
+}
+.fake-file-input {
+  padding: 16px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  font-size: 1rem;
+  background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(135deg, #f48fb1, #c2185b) border-box;
+  color: #6b6b6b;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 6px 14px rgba(194, 24, 91, 0.12);
+}
+
+.fake-file-input:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(194, 24, 91, 0.25);
+  color: #c2185b;
+}
+
+.fake-file-input:active {
+  transform: scale(0.97);
+}
+.fake-file-input span {
+  opacity: 0.85;
+}
+
+
+.write-blog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.write-blog-form input[type="text"],
+.write-blog-form input[type="date"],
+.write-blog-form textarea,
+.write-blog-form input[type="file"],
+.write-blog-form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: white;
+}
+
+.write-blog-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.write-blog-form button {
+  padding: 12px;
+  background-color: #c2185b;
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.write-blog-form button:hover {
+  background-color: #a3154e;
+}
+.blog-content-textarea {
+  height: 200px;
+  resize: vertical;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: white;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.form-group-half {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-group-half label {
+  margin-bottom: 0.5rem;
+  color: #c2185b;
+  font-weight: bold;
+}

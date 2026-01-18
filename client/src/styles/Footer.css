@@ -1,0 +1,75 @@
+.footer {
+  background-color: #c2185b;
+  color: white;
+  padding: 20px 20px 20px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, sans-serif;
+}
+
+.footer-container {
+  display: centre;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-section {
+  text-align: center;
+  margin-left: 15vh;
+}
+
+.footer-section h2,
+.footer-section h3 {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-section.about h2 {
+  text-align: center;
+  color: #fff !important; /* Ensure PCOS Wellness is white */
+}
+
+.footer-section p {
+  color: #f8f8f8;
+  line-height: 1.6;
+}
+
+.social-icons {
+  display: inline-flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd1dc;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid white;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #fce4ec;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    margin-bottom: 20px;
+  }
+}
